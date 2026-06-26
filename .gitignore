@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+
+# Virtual Environment
+venv/
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Alembic cache
+alembic/__pycache__/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Testing
+.pytest_cache/
+
+# FAISS
+*.faiss
+*.pkl
+
+# Uploads
+uploads/
+
+# Redis
+dump.rdb
